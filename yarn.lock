@@ -9941,10 +9941,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"discord-api-types@npm:^0.38.63":
-  version: 0.38.63
-  resolution: "discord-api-types@npm:0.38.63"
-  checksum: 10c0/d8a01eebddb0473fd098a4c0c8cd6de25bda70906c495a5d923ef80662cfb5c2def606c717787906d0f1b29548b28a9d831c29776a19d6ed9c296b8b7212b4bb
+"discord-api-types@npm:^0.38.65":
+  version: 0.38.65
+  resolution: "discord-api-types@npm:0.38.65"
+  checksum: 10c0/bf40c2ef1b867734669dd70c28c50c398282ef59860358ae09ac4f6d50a95126c50c1e47431fb990940af97b046dc733f65910bc88d278870d3db5aae63bd4cd
   languageName: node
   linkType: hard
 
@@ -14874,7 +14874,7 @@ __metadata:
     date-fns: "npm:^4.4.0"
     dd-trace: "npm:^5.138.0"
     diff: "npm:^9.0.0"
-    discord-api-types: "npm:^0.38.63"
+    discord-api-types: "npm:^0.38.65"
     docx: "npm:^9.16.2"
     email-providers: "npm:^2.29.0"
     emoji-regex: "npm:^10.6.0"
